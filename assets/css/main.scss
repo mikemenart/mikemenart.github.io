@@ -39,3 +39,63 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+
+
+/* Publication list */
+
+.page__content ul.publication-list {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.publication-list li {
+  padding: 1em 0;
+  margin: 0;
+  border-bottom: 1px solid #e5e7eb;
+  line-height: 1.5;
+}
+
+.publication-list li:last-child {
+  border-bottom: none;
+}
+
+.publication-list li p {
+  margin: 0;
+}
+
+/* Paper title */
+
+.publication-list li a {
+  font-weight: 600;
+  font-size: 1em;
+  color: #28658c;
+  text-decoration: none;
+}
+
+.publication-list li a:hover {
+  color: #174564;
+  text-decoration: underline;
+}
+
+/* Authors */
+
+.pub-authors {
+  font-size: 0.85em;
+  color: #626b73;
+}
+
+/* Conference label */
+
+.pub-venue {
+  display: inline-block;
+  margin-top: 0.35em;
+  padding: 0.15em 0.65em;
+  background-color: #e9eff6;
+  color: #355573;
+  border-radius: 4px;
+  font-size: 0.75em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
