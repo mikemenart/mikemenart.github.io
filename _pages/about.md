@@ -63,10 +63,11 @@ Publications
 
 Publications
 ----
-- [A Framework for Copyright and Reconstruction Protection via Max Information](/files/Copyright_Protections_for_Generative_Models)<br>
+
+- [A Framework for Copyright and Reconstruction Protection via Max Information](/files/Copyright_Protections_for_Generative_Models.pdf)<br>
   <span class="pub-authors"><strong>M. Menart</strong>, M. Mukhtar, V. Gupta, N. Papernot</span><br>
   <span class="pub-venue">Preprint</span>
-
+{: .publication-list}
 
 Reaching Out
 ----
