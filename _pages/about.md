@@ -61,7 +61,7 @@ Publications
 {: .publication-list}
 
 
-Publications
+Preprints
 ----
 
 - [A Framework for Copyright and Reconstruction Protection via Max Information](/files/Copyright_Protections_for_Generative_Models.pdf)<br>
